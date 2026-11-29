@@ -30,6 +30,22 @@ La documentation officielle Helm décrit ainsi le format qu'il utilise :
 > décrivent un groupe de ressources Kubernetes liées entre elles. »
 > — [Helm — Charts](https://helm.sh/docs/topics/charts/)
 
+### Générer la structure de départ, avec `helm create`
+
+Plutôt que d'écrire ces fichiers un par un, Helm fournit une commande qui génère un squelette de
+chart complet :
+
+```shell
+helm create petclinic
+```
+
+> « Cette commande crée un répertoire de chart avec les fichiers et répertoires courants utilisés
+> dans un chart. »
+> — [Helm — helm create](https://helm.sh/docs/helm/helm_create/)
+
+Les fichiers et dossiers suivants sont créés automatiquement ; il ne reste qu'à les adapter à
+`petclinic` (voir les sections ci-dessous).
+
 ### Structure d'un chart
 
 ```text
